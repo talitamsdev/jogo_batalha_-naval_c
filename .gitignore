@@ -1,0 +1,12 @@
+# Ignorar arquivos e pastas do VSCode
+.vscode/
+
+# Ignorar executáveis gerados
+bin/
+*.exe
+*.out
+*.o
+
+# Ignorar arquivos temporários
+*.log
+*.tmp
